@@ -1,5 +1,5 @@
 
-title: AI WILD West -- January 29–30, 2026 # ---AI Workshop on Inverse problem, Learning & imaging Data in the West 
+title: AI WILD West
 
 social-network-links:
   email: "hong-phuong.dang@centralesupelec.fr"
@@ -14,13 +14,9 @@ url: "https://wildwestworkshop.github.io/" # the base hostname & protocol for yo
 
 navbar-links:
   About: "/"
-  Program: "program"
-  Contributions: "abstract"
-  Submission & Registration: "registration"
-  Venue: "venue"
-  Organizing Committee: "organizingcommittee"
-  
-  
+  Edition:
+    - "2026": "/2026/"
+    - "2028": "/2028/"
 
 # Image to show in the navigation bar - works best with a square image
 # Remove this parameter if you don't want an image in the navbar
